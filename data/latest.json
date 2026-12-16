@@ -1,24 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T06:50:03Z",
-  "lastUpdatedLocal": "2026-12-16 00:50 UTC-06:00",
+  "lastUpdated": "2026-12-16T21:57:56Z",
+  "lastUpdatedLocal": "2026-12-16 15:57 UTC-06:00",
   "dataMode": "public_web_signals_with_status_inference",
   "newSinceYesterday": 0,
   "changeSummary": {
     "new": 0,
     "removed": 0,
-    "changed": 8,
+    "changed": 0,
     "newIds": [],
     "removedIds": [],
-    "changedIds": [
-      "inmuebles24|https://www.inmuebles24.com/|lago-titicaca-91,-puerto-vallarta,-jalisco|house",
-      "kim-kieler-sold-listings|https://kimkieler.net/homepage/sold-listings/|paseo-de-la-marina-24,-puerto-vallarta,-jalisco|house",
-      "mexico-life-realty-blog|https://mexicolife.com/blog/|carr.-barra-de-navidad-km-7,-puerto-vallarta,-jalisco|land",
-      "point2-puerto-vallarta|https://www.point2homes.com/mx/real-estate-listings/jalisco/puerto-vallarta.html|calle-morelos-118,-puerto-vallarta,-jalisco|apartment",
-      "pvrpv-real-estate|https://pvrpv.com/realestate/|brasil-1448,-puerto-vallarta,-jalisco|apartment",
-      "pvrpv-real-estate|https://pvrpv.com/realestate/|pilitas-166,-puerto-vallarta,-jalisco|condo",
-      "vallarta-real-estate|https://www.vallartarealestate.com/|amapas-353,-puerto-vallarta,-jalisco|condo",
-      "vallarta-real-estate|https://www.vallartarealestate.com/|parcela-17,-puerto-vallarta,-jalisco|land"
-    ]
+    "changedIds": []
   },
   "highlights": {
     "newTodayIds": [
@@ -97,12 +88,6 @@
     },
     "trend": [
       {
-        "runAt": "2026-12-01T04:18:08Z",
-        "listingCount": 8,
-        "new": 0,
-        "sold": 1
-      },
-      {
         "runAt": "2026-12-02T12:01:38Z",
         "listingCount": 8,
         "new": 0,
@@ -176,6 +161,12 @@
       },
       {
         "runAt": "2026-12-15T11:01:44Z",
+        "listingCount": 8,
+        "new": 0,
+        "sold": 1
+      },
+      {
+        "runAt": "2026-12-16T06:50:03Z",
         "listingCount": 8,
         "new": 0,
         "sold": 1
